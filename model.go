@@ -124,7 +124,7 @@ var seed string
 func defaultCatalog() []app {
 	var apps []app
 	for _, line := range strings.Split(strings.TrimSpace(seed), "\n") {
-		fields := strings.Split(line, "\t")
+		fields := strings.Split(strings.TrimSuffix(line, "\r"), "\t")
 		apps = append(apps, app{
 			ID: "w." + fields[2], Name: fields[1], Category: fields[0],
 			Kind: wingetKind, Package: fields[2], Track: true, Description: fields[3], DescriptionEN: fields[4],
@@ -136,7 +136,7 @@ func defaultCatalog() []app {
 func enrichCatalog(apps []app, revision int) {
 	known := make(map[string][6]string)
 	for _, line := range strings.Split(strings.TrimSpace(seed), "\n") {
-		fields := strings.Split(line, "\t")
+		fields := strings.Split(strings.TrimSuffix(line, "\r"), "\t")
 		known[strings.ToLower(fields[2])] = [6]string(fields)
 	}
 	for i := range apps {

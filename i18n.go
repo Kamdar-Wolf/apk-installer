@@ -13,7 +13,7 @@ var englishTSV string
 var english = func() map[string]string {
 	words := map[string]string{}
 	for _, line := range strings.Split(englishTSV, "\n") {
-		if cs, en, ok := strings.Cut(line, "\t"); ok {
+		if cs, en, ok := strings.Cut(strings.TrimSuffix(line, "\r"), "\t"); ok {
 			words[cs] = en
 		}
 	}
