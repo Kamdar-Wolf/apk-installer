@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nápověda | Kamdar Installer</title>
+<style>/* HELP_STYLE */</style>
+</head>
+<body>
+<header><h1>Nápověda Kamdar Installeru</h1><p>Hromadná instalace, aktualizace a přenos vlastního katalogu mezi počítači s Windows.</p><a href="Help.html" lang="en">English</a></header>
+<div class="wrap">
+<nav aria-label="Obsah"><strong>Obsah</strong><ul>
+<li><a href="#start">Rychlý start</a></li><li><a href="#catalog">Správa katalogu</a></li>
+<li><a href="#sources">Přidání aplikace</a></li><li><a href="#web">Aktuální verze z webu</a></li>
+<li><a href="#folders">Umístění při instalaci</a></li><li><a href="#files">Vlastní soubory</a></li>
+<li><a href="#package">Instalační balíčky</a></li><li><a href="#updates">Aktualizace</a></li>
+<li><a href="#move">Přenos a záloha</a></li><li><a href="#problems">Řešení problémů</a></li>
+</ul></nav>
+<main>
+<section id="start"><h2>Rychlý start</h2>
+<ol><li>Rozbalte program do složky, do které můžete zapisovat, například do <strong>Dokumentů</strong>. Na procesoru Intel nebo AMD spusťte verzi x64. Pro Windows na ARM použijte ARM64.</li>
+<li>V <strong>Katalogu</strong> vyberte kategorii vlevo nebo vyhledejte aplikaci podle názvu, popisu či ID. Zaškrtněte vše, co chcete instalovat.</li>
+<li>Klikněte na <strong>Nainstalovat výběr</strong> nebo <strong>Vytvořit balíček EXE</strong>. Dvojklik v katalogu nabídne instalaci jedné aplikace.</li>
+<li>Sledujte výsledek v <strong>Protokolu</strong>. Pro položky WinGet potřebujete internet a aktuální App Installer. <a href="https://learn.microsoft.com/cs-cz/windows/package-manager/winget/">Dokumentace WinGet</a></li></ol></section>
+<section id="catalog"><h2>Správa katalogu</h2>
+<ul><li>Kliknutím na záhlaví sloupce seřadíte zobrazené položky. Opakované kliknutí obrátí směr. Postup funguje i v <strong>Aktualizacích</strong>.</li>
+<li><kbd>Shift</kbd> + klik označí rozsah řádků, <kbd>Ctrl</kbd> + klik jednotlivé řádky a <kbd>Ctrl</kbd> + <kbd>A</kbd> všechny zobrazené řádky. Tlačítka <strong>Zaškrtnout označené</strong> a <strong>Odškrtnout označené</strong> mění instalační výběr.</li>
+<li>Přetažením do levého panelu změníte kategorii. <kbd>Delete</kbd> po potvrzení odebere označené záznamy z katalogu. <kbd>Ctrl</kbd> + <kbd>Z</kbd> vrátí poslední úpravu.</li>
+<li>Při startu je výběr prázdný. Často používaný výběr uložte přes <strong>Instalační sestavy</strong>.</li>
+<li>Přepínač <strong>CZ / EN</strong> mění jazyk rozhraní. V <strong>Nastavení</strong> můžete zvlášť zadat preferovaný jazyk instalací WinGet, třeba <code>cs-CZ</code>.</li></ul></section>
+<section id="sources"><h2>Přidání aplikace</h2>
+<p>Zvolte <strong>Přidat aplikaci</strong> a vyberte zdroj. Tlačítkem <strong>Podrobnosti</strong> doplníte krátký popis v češtině i angličtině.</p>
+<dl><dt>WinGet</dt><dd>Zadejte přesné ID, například <code>DeepL.DeepL</code>, nebo klikněte na <strong>Najít ve WinGet</strong> a vyberte výsledek. Prázdné pole verze používá aktuální vydání.</dd>
+<dt>Místní soubor</dt><dd>Vyberte skutečný instalační soubor EXE nebo MSI. Program načte dostupné údaje, vypočítá SHA-256 a při uložení přidá kopii do složky <code>Zdroje</code>.</dd>
+<dt>Přenosná složka</dt><dd>Vyberte složku s rozbalenou aplikací. Správce uloží celý obsah do <code>Zdroje</code>. Pro zástupce v nabídce Start vyberte hlavní EXE v této složce.</dd>
+<dt>Z webu (EXE/MSI)</dt><dd>Zadejte název a odkaz HTTPS. Nastavení hledání aktuální verze popisuje následující část.</dd>
+<dt>HTTPS zdroj verzí</dt><dd>Pro pokročilé použití. Zdroj JSON dodává <code>version</code>, <code>url</code> a <code>sha256</code>. Zadejte název pro detekci ve Windows a otisk platného podpisového certifikátu vydavatele.</dd></dl>
+<p>Místní soubory a složky lze přetáhnout z Průzkumníka do okna. Při přetažení více položek se otevřou formuláře postupně.</p></section>
+<section id="web"><h2>Aktuální verze z webu</h2>
+<ol><li>Do zdroje <strong>Z webu (EXE/MSI)</strong> vložte odkaz na stabilní stránku ke stažení nebo odkaz, který vydavatel přesměrovává na poslední verzi.</li>
+<li>Zapněte <strong>Při instalaci hledat aktuální verzi na tomto odkazu</strong> a klikněte na <strong>Načíst a uložit</strong>. Správce při přidání soubor prohlédne a vypočte SHA-256.</li>
+<li>Při instalaci se zdroj znovu načte. V seznamu vydání stejného souboru se verze porovnávají číselně. U podporovaných stránek s odpočtem se použije odkaz v HTML nebo přesměrování.</li></ol>
+<p>Například na oficiální stránce AntiDupl vede EXE k samorozbalovacímu archivu. Po jeho spuštění vyberete složku přímo v okně archivu. <a href="https://ermig1979.github.io/AntiDupl/english/download.html">Stránka ke stažení AntiDupl</a></p>
+<div class="note">Při více různých variantách použijte konkrétní odkaz výrobce. Stránky, které vytvářejí odkaz výhradně v JavaScriptu, vyžadují přihlášení nebo CAPTCHA, potřebují přímý odkaz na EXE/MSI. U nové verze bez dříve ověřeného podpisu se program zeptá na potvrzení. Po výměně certifikátu vydavatele použijte <strong>Znovu načíst údaje</strong>.</div>
+<p>Vypnutím hledání ponecháte konkrétní soubor ověřený uloženým SHA-256. <strong>Pokročilé nastavení</strong> umožňuje upravit identifikační údaje a argumenty výrobce.</p></section>
+<section id="folders"><h2>Umístění při instalaci</h2>
+<h3>Instalátory EXE, MSI a WinGet</h3>
+<ul><li><strong>Výchozí režim</strong> používá umístění a způsob instalace vydavatele podle katalogu. U automaticky rozpoznaného Inno Setup a u MSI je k dispozici tichá instalace. Neznámé EXE obvykle otevře průvodce.</li>
+<li><strong>Vlastní umístění</strong> nabídne volbu po jednotlivých položkách. U vlastních EXE/MSI vyberte cestu v průvodci výrobce, pokud ji umožňuje měnit. Pro WinGet lze předat vybranou cestu. <a href="https://learn.microsoft.com/cs-cz/windows/package-manager/winget/install">Podpora parametrů WinGet</a></li>
+<li>U již nainstalované aplikace může fronta instalaci přeskočit. Umístění už nainstalované aplikace zůstává stejné.</li></ul>
+<h3>Přenosná složka</h3>
+<p><strong>Zdrojová složka</strong> obsahuje soubory aplikace. Pole <strong>Kam zkopírovat aplikaci na tomto počítači</strong> určuje, kam se jejich obsah při instalaci zkopíruje. Prázdný cíl použije cestu podobnou <code>%LOCALAPPDATA%\Programs\AntiDupl</code>. Vlastní umístění při spuštění fronty může tento cíl změnit pro daný běh.</p></section>
+<section id="files"><h2>Vlastní soubory po instalaci</h2>
+<ol><li>Označte aplikaci a otevřete <strong>Upravit → Vlastní soubory</strong>.</li>
+<li>Přidejte soubor nebo složku. Do cíle zadejte cestu od instalační složky aplikace a zahrňte název souboru nebo složky. Například u IrfanView vložte <code>i_view64.ini</code> přímo do kořene nebo <code>Plugins\MojeRozsireni</code> do podsložky.</li>
+<li>Kořen ponechte prázdný pro automatické zjištění. Pokud Windows vrátí víc možností nebo složku nelze určit, při ruční instalaci se otevře výběr skutečné složky.</li>
+<li>Klikněte na <strong>Uložit přílohu → Použít vlastní soubory → Uložit aplikaci</strong>. Pro přepis existujícího souboru zaškrtněte příslušnou volbu u přílohy.</li></ol>
+<p>Například při instalaci IrfanView do <code>D:\Aplikace\IrfanView</code> cílový soubor <code>i_view64.ini</code> skončí v <code>D:\Aplikace\IrfanView\i_view64.ini</code>. Přílohy lze zkopírovat i do již nainstalovaného programu. U chráněných složek, jako je Program Files, může Windows vyžadovat oprávnění správce.</p>
+<div class="note">Přílohy včetně licenčních klíčů zůstávají čitelné v přenosné složce a ve vytvořených balíčcích. Zvažte, komu tyto soubory předáváte.</div></section>
+<section id="package"><h2>Instalační balíčky</h2>
+<ol><li>Zaškrtněte aplikace, zvolte <strong>Vytvořit balíček EXE</strong> a uložte výsledek.</li>
+<li>Místní instalátory, přenosné složky a přílohy jsou součástí EXE. Volba <strong>Přibalit také vlastní instalátory z HTTPS a zdrojů verzí</strong> uloží právě dostupné vydání. WinGet při spuštění balíčku potřebuje internet a App Installer.</li>
+<li>Na cílovém počítači otevřete EXE. Vyberte režim umístění a sledujte průběh. <strong>Zopakovat neúspěšné</strong> zkusí znovu chyby z poslední fronty. Zastavení fronty ponechá právě běžící instalátor dokončit práci.</li></ol>
+<p>V <strong>Nastavení → Podpis balíčků</strong> můžete nastavit vlastní podpisový certifikát a SignTool. Certifikát s privátním klíčem musí být dostupný na počítači, kde balíčky vytváříte. <a href="https://learn.microsoft.com/cs-cz/windows/win32/seccrypto/signtool">Dokumentace SignTool</a></p></section>
+<section id="updates"><h2>Aktualizace</h2>
+<ul><li>V kartě <strong>Aktualizace</strong> klikněte na <strong>Zkontrolovat</strong>. Seřaďte výsledek podle <strong>Stavu</strong> nebo v nabídce zvolte <strong>Nainstalované aplikace</strong> či <strong>Dostupné aktualizace</strong>.</li>
+<li>V <strong>Nastavení</strong> lze zapnout kontrolu při přihlášení a denně, případně automatickou instalaci dostupných aktualizací. Instalátory vyžadující průvodce nebo potvrzení nového nepodepsaného souboru spusťte ručně.</li>
+<li>U webového zdroje nemusí přímý odkaz prozradit číslo verze. Správce může při ruční instalaci stáhnout aktuální soubor a načíst údaje z něj.</li></ul></section>
+<section id="move"><h2>Přenos a záloha</h2>
+<ol><li>Zavřete Kamdar Installer. V <strong>Nastavení → Otevřít složku instalátoru</strong> najdete jeho umístění. Složku můžete otevřít před zavřením programu.</li>
+<li>Zkopírujte celou složku včetně EXE, <code>katalog.json</code> a <code>Zdroje</code>. Na novém počítači otevřete EXE ze složky, kam jste ji zkopírovali.</li>
+<li>Při prvním spuštění v nové složce bez místního katalogu může program převzít původní katalog z <code>%LOCALAPPDATA%\KamdarInstaller</code> a zkopírovat ještě dostupné přílohy. Pokud některý soubor chybí, zvolte jej znovu v úpravách položky.</li></ol>
+<p>Katalog obsahuje také nastavení, jazyk a uložené sestavy. <code>Protokoly</code> a <code>aktualizace.json</code> vznikají vedle EXE. Plánovač, instalované aplikace a certifikáty patří k místnímu systému. Export profilu JSON přenáší seznam a odkazy, fyzické soubory zůstávají v <code>Zdroje</code>.</p></section>
+<section id="problems"><h2>Řešení problémů</h2>
+<dl><dt>Windows nezná složku pro přílohy.</dt><dd>V dialogu vyberte adresář obsahující hlavní EXE aplikace. Pro zvláštní cíle můžete zadat známý kořen v nastavení vlastních souborů.</dd>
+<dt>Windows nepovolil zápis přílohy.</dt><dd>Pokud je cílem chráněný adresář a souboru důvěřujete, spusťte správce nebo balíček s odpovídajícím oprávněním a zkuste instalaci nebo aplikaci příloh znovu.</dd>
+<dt>Chybí místní zdroj.</dt><dd>Otevřete položku a vyberte původní instalátor, složku nebo přílohu znovu. Při přenosu ověřte, že jste zahrnuli celou složku <code>Zdroje</code>.</dd>
+<dt>SmartScreen zobrazil upozornění.</dt><dd>Ověřte původ souboru a podpis. Veřejný podpis a reputace souboru ovlivňují hodnocení Windows. <a href="https://learn.microsoft.com/cs-cz/windows/apps/package-and-deploy/smartscreen-reputation">Informace Microsoftu</a></dd>
+<dt>Jedna instalace selhala.</dt><dd>V protokolu najděte jméno aplikace, text chyby a návratový kód. Po opravě použijte <strong>Zopakovat neúspěšné</strong>.</dd></dl></section>
+</main></div>
+</body></html>

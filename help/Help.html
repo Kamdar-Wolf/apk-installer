@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help | Kamdar Installer</title>
+<style>/* HELP_STYLE */</style>
+</head>
+<body>
+<header><h1>Kamdar Installer Help</h1><p>Batch installation, updates and a catalog you can move between Windows computers.</p><a href="Napoveda.html" lang="cs">Čeština</a></header>
+<div class="wrap">
+<nav aria-label="Contents"><strong>Contents</strong><ul>
+<li><a href="#start">Quick start</a></li><li><a href="#catalog">Catalog management</a></li>
+<li><a href="#sources">Add an application</a></li><li><a href="#web">Latest web release</a></li>
+<li><a href="#folders">Installation folders</a></li><li><a href="#files">Custom files</a></li>
+<li><a href="#package">Installation bundles</a></li><li><a href="#updates">Updates</a></li>
+<li><a href="#move">Move and back up</a></li><li><a href="#problems">Troubleshooting</a></li>
+</ul></nav>
+<main>
+<section id="start"><h2>Quick start</h2><ol>
+<li>Extract the program into a writable folder such as <strong>Documents</strong>. Run x64 on Intel or AMD computers. Use ARM64 for Windows on Arm.</li>
+<li>In the <strong>Catalog</strong>, choose a category in the sidebar or search by name, description or ID. Check the apps you want.</li>
+<li>Click <strong>Install selection</strong> or <strong>Create EXE bundle</strong>. Double-click an app to install that individual entry.</li>
+<li>Follow progress in the <strong>Log</strong>. WinGet entries require an internet connection and an up-to-date App Installer. <a href="https://learn.microsoft.com/en-us/windows/package-manager/winget/">WinGet documentation</a></li>
+</ol></section>
+<section id="catalog"><h2>Catalog management</h2><ul>
+<li>Click a column heading to sort. Click again to reverse the order. The <strong>Updates</strong> table supports the same controls.</li>
+<li><kbd>Shift</kbd> + click highlights a range, <kbd>Ctrl</kbd> + click individual rows and <kbd>Ctrl</kbd> + <kbd>A</kbd> all visible rows. Use <strong>Check highlighted</strong> or <strong>Uncheck highlighted</strong> to update the installation selection.</li>
+<li>Drag highlighted rows to the sidebar to change their category. <kbd>Delete</kbd> removes the highlighted catalog entries after confirmation. <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes the last edit.</li>
+<li>Checkmarks start empty. Save frequently used selections under <strong>Install presets</strong>.</li>
+<li>Use <strong>CZ / EN</strong> to switch interface language. Set a separate WinGet language preference under <strong>Settings</strong>, for example <code>en-US</code>.</li>
+</ul></section>
+<section id="sources"><h2>Add an application</h2>
+<p>Select <strong>Add application</strong> and choose a source. Use <strong>Details</strong> for Czech and English descriptions.</p>
+<dl><dt>WinGet</dt><dd>Enter an exact ID, such as <code>DeepL.DeepL</code>, or choose a result from WinGet search. Leave the version blank for the current release.</dd>
+<dt>Local file</dt><dd>Select the actual EXE or MSI installer. The app reads available metadata, calculates SHA-256 and copies the source into <code>Zdroje</code> when you save.</dd>
+<dt>Portable folder</dt><dd>Select the folder containing the unpacked application. The whole folder is copied into <code>Zdroje</code>. Choose its main EXE if you want a Start menu shortcut.</dd>
+<dt>From the web (EXE/MSI)</dt><dd>Enter a name and an HTTPS URL. The next section covers download pages and updates.</dd>
+<dt>HTTPS version feed</dt><dd>Use a JSON feed containing <code>version</code>, <code>url</code> and <code>sha256</code>. Set the Windows detection name and the publisher's valid signing certificate thumbprint.</dd></dl>
+<p>You can drag local files and folders from File Explorer into the app. Dropping several opens their forms in order.</p></section>
+<section id="web"><h2>Latest web release</h2><ol>
+<li>Choose <strong>From the web (EXE/MSI)</strong> and enter a stable download page or an HTTPS link maintained by the publisher.</li>
+<li>Enable <strong>Look for the latest version at install time</strong> and click <strong>Inspect and save</strong>. Saving inspects the installer and calculates SHA-256.</li>
+<li>During installation the app revisits the source. It compares release numbers in matching filenames and follows supported countdown links exposed in HTML or HTTPS redirects.</li></ol>
+<p>AntiDupl is an example of a version list. Its EXE is a self-extracting archive. Choose the extraction location in the archive's window. <a href="https://ermig1979.github.io/AntiDupl/english/download.html">AntiDupl download page</a></p>
+<div class="note">For ambiguous download variants, use the specific publisher link. Pages that generate links entirely in JavaScript or require sign-in or a CAPTCHA need a direct EXE/MSI link. A new file without a previously verified signature requires confirmation. After a publisher certificate changes, refresh the installer details.</div>
+<p>Clear the latest-version option to keep a particular file checked against its stored SHA-256. <strong>Advanced settings</strong> allows you to adjust detection and publisher-specific arguments.</p></section>
+<section id="folders"><h2>Installation folders</h2>
+<h3>EXE, MSI and WinGet</h3><ul>
+<li><strong>Default</strong> uses the vendor's destination and the catalog configuration. MSI and recognized Inno Setup installers support unattended installation. Unknown EXE installers typically open their wizard.</li>
+<li><strong>Choose location</strong> offers a choice for each app. For custom EXE/MSI installers choose the path in the vendor wizard where supported. WinGet accepts a requested path when the package supports it. <a href="https://learn.microsoft.com/en-us/windows/package-manager/winget/install">WinGet install options</a></li>
+<li>Already installed apps may be skipped. Their installed folders stay in place.</li></ul>
+<h3>Portable folders</h3><p>The source is the ready-to-run folder. The destination is where the app copies its contents during installation, for example <code>%LOCALAPPDATA%\Programs\AntiDupl</code>. You can override that location for a single run.</p></section>
+<section id="files"><h2>Custom files after installation</h2><ol>
+<li>Highlight an app and open <strong>Edit → Custom files</strong>.</li>
+<li>Add a file or folder. Enter a destination relative to the installed application folder, including its final name. In IrfanView, use <code>i_view64.ini</code> or <code>Plugins\MyExtension</code>.</li>
+<li>Leave the application root blank for automatic discovery. If Windows provides no clear folder, a manually started installation asks you to select the actual application folder.</li>
+<li>Save the attachment, apply the list and save the application. Enable overwrite for an attachment if existing files should be replaced.</li></ol>
+<p>For IrfanView installed in <code>D:\Apps\IrfanView</code>, <code>i_view64.ini</code> is copied to <code>D:\Apps\IrfanView\i_view64.ini</code>. Attachments also work with installed programs. Windows may require administrator rights for folders such as Program Files.</p>
+<div class="note">Recipients can read files in the portable folder or the resulting bundle, including any license keys you include.</div></section>
+<section id="package"><h2>Installation bundles</h2><ol>
+<li>Check the apps, select <strong>Create EXE bundle</strong> and save it.</li>
+<li>The bundle contains local installers, portable folders and attachments. Selecting the option to embed web installers includes the release delivered at build time. WinGet uses an internet connection and App Installer at run time.</li>
+<li>Open the EXE on the destination computer, choose the installation mode and check the log. <strong>Retry failed</strong> retries failed entries from the last queue. Stopping the queue lets the running installer finish.</li></ol>
+<p>Configure code signing under <strong>Settings → Bundle signing</strong>. The signing certificate and private key must be available on the build computer. <a href="https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool">SignTool documentation</a></p></section>
+<section id="updates"><h2>Updates</h2><ul>
+<li>Click <strong>Check</strong> in <strong>Updates</strong>. Sort by <strong>Status</strong> or use the filter to see installed apps or available updates.</li>
+<li><strong>Settings</strong> supports checks at sign-in and daily. Automatic updates are optional. Setups requiring a wizard or confirmation of a new unsigned file need a manual run.</li>
+<li>Some web URLs do not expose a version number. A manually started installation can still download and inspect the current file.</li></ul></section>
+<section id="move"><h2>Move and back up</h2><ol>
+<li>Locate the folder with <strong>Settings → Open installer folder</strong> and close Kamdar Installer.</li>
+<li>Copy the entire folder, including the EXE, <code>katalog.json</code> and <code>Zdroje</code>. Run the EXE from its new folder.</li>
+<li>When no local catalog is present, the app can import the previous catalog from <code>%LOCALAPPDATA%\KamdarInstaller</code> and copy attachments still available there or at their original paths. Re-select any reported missing files.</li></ol>
+<p>The catalog contains preferences, presets and language. <code>Protokoly</code> and <code>aktualizace.json</code> are created beside the EXE. Scheduled tasks, installed programs and certificates belong to Windows. A profile export contains the list and source references. Include <code>Zdroje</code> when sharing the corresponding files.</p></section>
+<section id="problems"><h2>Troubleshooting</h2><dl>
+<dt>Windows cannot identify the application folder.</dt><dd>Select the folder containing the application's main executable. You can also add a known root in the custom file settings.</dd>
+<dt>Windows denies write access.</dt><dd>For a protected folder, run the trusted manager or bundle with suitable permissions and retry.</dd>
+<dt>A local source is missing.</dt><dd>Edit the app and re-select the installer, folder or attachment. If you moved the app, check that the entire <code>Zdroje</code> folder was copied.</dd>
+<dt>SmartScreen shows a warning.</dt><dd>Verify the source and signature. Public trust and reputation affect the Windows verdict. <a href="https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation">Microsoft information</a></dd>
+<dt>An installation failed.</dt><dd>Find the entry and its message or exit code in the log. After fixing the issue, use <strong>Retry failed</strong>.</dd>
+</dl></section>
+</main></div>
+</body></html>

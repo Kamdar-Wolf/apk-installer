@@ -1,0 +1,157 @@
+Prohlížeče	Google Chrome	Google.Chrome	Webový prohlížeč s profily a synchronizací účtu Google.	Web browser with profiles and Google account sync.	Prohlížeče
+Prohlížeče	Mozilla Firefox	Mozilla.Firefox	Nezávislý prohlížeč s rozšířeními a ochranou proti sledování.	Independent browser with extensions and tracking protection.	Prohlížeče
+Prohlížeče	Microsoft Edge	Microsoft.Edge	Prohlížeč Microsoftu s profily a nástroji pro čtení PDF.	Microsoft browser with profiles and built-in PDF tools.	Prohlížeče
+Prohlížeče	Brave	Brave.Brave	Prohlížeč se zabudovaným blokováním reklam a sledování.	Web browser with built-in ad and tracker blocking.	Prohlížeče
+Prohlížeče	Opera	Opera.Opera	Prohlížeč s bočním panelem a pracovními prostory.	Web browser with a sidebar and workspaces.	Prohlížeče
+Prohlížeče	Vivaldi	Vivaldi.Vivaldi	Přizpůsobitelný prohlížeč se seskupováním a dlaždicemi karet.	Customizable browser with tab grouping and tiling.	Prohlížeče
+Komunikace	Zoom	Zoom.Zoom	Videohovory, online schůzky a sdílení obrazovky.	Video calls, online meetings and screen sharing.	Komunikace
+Komunikace	Microsoft Teams	Microsoft.Teams	Pracovní chat, videokonference a týmová spolupráce.	Work chat, video meetings and team collaboration.	Komunikace
+Komunikace	Discord	Discord.Discord	Textový a hlasový chat pro komunity a herní skupiny.	Text and voice chat for communities and gaming groups.	Komunikace
+Komunikace	Telegram Desktop	Telegram.TelegramDesktop	Klient Telegramu pro zprávy, kanály a přenos souborů.	Telegram client for messages, channels and file sharing.	Komunikace
+Komunikace	Thunderbird	Mozilla.Thunderbird	Poštovní klient se správou více účtů a kalendářem.	Email client with multiple accounts and a calendar.	Komunikace
+Komunikace	Slack	SlackTechnologies.Slack	Týmová komunikace v kanálech a přímých zprávách.	Team communication through channels and direct messages.	Komunikace
+Komunikace	Pidgin	Pidgin.Pidgin	Chatovací klient pro více komunikačních protokolů.	Chat client for multiple messaging protocols.	Komunikace
+Komunikace	Signal	OpenWhisperSystems.Signal	Desktopový klient pro šifrované zprávy a hovory.	Desktop client for encrypted messages and calls.	Komunikace
+Média	VLC	VideoLAN.VLC	Přehrávač videa, zvuku, disků a síťových streamů.	Player for video, audio, discs and network streams.	Média
+Média	AIMP	AIMP.AIMP	Hudební přehrávač s playlisty, knihovnou a ekvalizérem.	Music player with playlists, a library and an equalizer.	Média
+Média	foobar2000	PeterPawlowski.foobar2000	Přizpůsobitelný přehrávač a správce hudební knihovny.	Customizable player and music library manager.	Média
+Média	Winamp	Winamp.Winamp	Hudební přehrávač s playlisty a vizualizacemi.	Music player with playlists and visualizations.	Média
+Média	Audacity	Audacity.Audacity	Vícekanálový záznam, střih a úprava zvuku.	Multitrack audio recording, editing and processing.	Média
+Média	HandBrake	HandBrake.HandBrake	Převod a komprese videa pomocí předvoleb.	Video conversion and compression using presets.	Média
+Média	OBS Studio	OBSProject.OBSStudio	Nahrávání obrazovky a živé vysílání s vlastními scénami.	Screen recording and live streaming with custom scenes.	Média
+Média	Kodi	XBMCFoundation.Kodi	Multimediální centrum pro domácí knihovnu videí a hudby.	Media center for a home video and music library.	Média
+Média	Spotify	Spotify.Spotify	Přehrávání streamované hudby a podcastů.	Streaming client for music and podcasts.	Média
+Grafika	Blender	BlenderFoundation.Blender	3D modelování, animace, simulace a renderování.	3D modeling, animation, simulation and rendering.	Grafika
+Grafika	GIMP	GIMP.GIMP.3	Editor rastrové grafiky pro retuše a práci s vrstvami.	Raster graphics editor for retouching and layer-based work.	Grafika
+Grafika	Krita	KDE.Krita	Digitální malba a ilustrace s rozšiřitelnými štětci.	Digital painting and illustration with customizable brushes.	Grafika
+Grafika	Inkscape	Inkscape.Inkscape	Vektorová grafika a úprava výkresů ve formátu SVG.	Vector graphics and SVG illustration editing.	Grafika
+Grafika	Paint.NET	dotPDN.PaintDotNet	Jednoduchý editor obrázků s vrstvami a efekty.	Image editor with layers and effects.	Grafika
+Grafika	IrfanView	IrfanSkiljan.IrfanView	Rychlý prohlížeč obrázků s dávkovou konverzí.	Fast image viewer with batch conversion.	Grafika
+Grafika	XnView MP	XnSoft.XnViewMP	Procházení, třídění a hromadný převod snímků.	Browse, organize and batch-convert images.	Grafika
+Grafika	FastStone Image Viewer	FastStone.Viewer	Prohlížení fotografií a základní úpravy snímků.	Photo viewing and basic image editing.	Grafika
+Grafika	ShareX	ShareX.ShareX	Snímky obrazovky, záznam výřezů a automatizace sdílení.	Screenshots, region recording and sharing workflows.	Grafika
+Dokumenty	LibreOffice	TheDocumentFoundation.LibreOffice	Kancelářská sada pro texty, tabulky a prezentace.	Office suite for documents, spreadsheets and presentations.	Dokumenty
+Dokumenty	SumatraPDF	SumatraPDF.SumatraPDF	Lehká čtečka PDF, e-knih a komiksových archivů.	Lightweight reader for PDF, ebooks and comic archives.	Dokumenty
+Dokumenty	Adobe Acrobat Reader	Adobe.Acrobat.Reader.64-bit	Prohlížení, vyplňování a komentování PDF dokumentů.	View, fill and annotate PDF documents.	Dokumenty
+Dokumenty	Foxit PDF Reader	Foxit.FoxitReader	Čtečka PDF s poznámkami, formuláři a vyhledáváním.	PDF reader with annotations, forms and search.	Dokumenty
+Dokumenty	PDF24 Creator	geeksoftwareGmbH.PDF24Creator	Tvorba, slučování, rozdělování a komprese PDF.	Create, merge, split and compress PDFs.	Dokumenty
+Dokumenty	ONLYOFFICE Desktop Editors	ONLYOFFICE.DesktopEditors	Kancelářské editory dokumentů, tabulek a prezentací.	Desktop editors for documents, spreadsheets and presentations.	Dokumenty
+Úložiště	Google Drive	Google.GoogleDrive	Synchronizace souborů Google Disku s počítačem.	Sync Google Drive files with your computer.	Úložiště
+Úložiště	Dropbox	Dropbox.Dropbox	Synchronizace a sdílení souborů pomocí Dropboxu.	File sync and sharing through Dropbox.	Úložiště
+Úložiště	Microsoft OneDrive	Microsoft.OneDrive	Synchronizace souborů s cloudovým úložištěm Microsoftu.	Sync files with Microsoft cloud storage.	Úložiště
+Úložiště	Nextcloud Desktop	Nextcloud.NextcloudDesktop	Synchronizace souborů se serverem Nextcloud.	Sync files with a Nextcloud server.	Úložiště
+Úložiště	Syncthing	Syncthing.Syncthing	Přímá synchronizace souborů mezi vlastními zařízeními.	Direct file synchronization across your own devices.	Úložiště
+Zabezpečení	Bitwarden	Bitwarden.Bitwarden	Správce hesel a přihlašovacích údajů s trezorem.	Password and credential manager with a vault.	Zabezpečení
+Zabezpečení	KeePass	DominikReichl.KeePass	Místní správce hesel s šifrovaným databázovým souborem.	Local password manager with an encrypted database file.	Zabezpečení
+Zabezpečení	KeePassXC	KeePassXCTeam.KeePassXC	Správce hesel s podporou databází KeePass.	Password manager compatible with KeePass databases.	Zabezpečení
+Síť a vzdálený přístup	Tailscale	Tailscale.Tailscale	Soukromá síť mezi zařízeními využívající WireGuard.	Private network between devices using WireGuard.	Zabezpečení
+Síť a vzdálený přístup	WireGuard	WireGuard.WireGuard	Klient a konfigurace rychlých tunelů VPN.	Client for configuring WireGuard VPN tunnels.	Zabezpečení
+Zabezpečení	Malwarebytes	Malwarebytes.Malwarebytes	Vyhledávání a odstraňování škodlivého softwaru.	Scan for and remove malicious software.	Zabezpečení
+Archivy	7-Zip	7zip.7zip	Balení a rozbalování archivů 7z, ZIP a dalších formátů.	Create and extract 7z, ZIP and other archives.	Nástroje
+Archivy	PeaZip	Giorgiotani.Peazip	Grafický správce archivů a dávkové komprese souborů.	Graphical archive manager with batch compression.	Nástroje
+Archivy	WinRAR	RARLab.WinRAR	Správa archivů RAR, ZIP a dalších formátů.	Manage RAR, ZIP and other archive formats.	Nástroje
+Disky a soubory	Everything	voidtools.Everything	Rychlé vyhledávání souborů a složek podle názvu.	Fast search for files and folders by name.	Nástroje
+Disky a soubory	TreeSize Free	JAMSoftware.TreeSize.Free	Přehled využití úložiště podle složek a velikostí.	View storage usage by folder and size.	Nástroje
+Disky a soubory	WinDirStat	WinDirStat.WinDirStat	Grafické zobrazení obsazeného místa na disku.	Visual breakdown of used disk space.	Nástroje
+Správa Windows	PowerToys	Microsoft.PowerToys	Sada nástrojů Windows pro okna, klávesy a dávkové úpravy.	Windows tools for window layout, keyboard shortcuts and batch work.	Nástroje
+Disky a soubory	Rufus	Rufus.Rufus	Tvorba zaváděcích USB disků z obrazů systému.	Create bootable USB drives from system images.	Nástroje
+Disky a soubory	CrystalDiskInfo	CrystalDewWorld.CrystalDiskInfo	Stav a údaje SMART disků SSD a HDD.	Health and SMART information for SSDs and hard drives.	Nástroje
+Nástroje	qBittorrent	qBittorrent.qBittorrent	Klient pro stahování a sdílení souborů přes BitTorrent.	Client for downloading and sharing files via BitTorrent.	Nástroje
+Správa Windows	Revo Uninstaller	RevoUninstaller.RevoUninstaller	Odinstalování aplikací a hledání jejich zbytků.	Uninstall software and scan for leftovers.	Nástroje
+Síť a vzdálený přístup	AnyDesk	AnyDesk.AnyDesk	Vzdálená plocha a technická podpora mezi počítači.	Remote desktop and support between computers.	Nástroje
+Síť a vzdálený přístup	TeamViewer	TeamViewer.TeamViewer	Vzdálený přístup, podpora a sdílení obrazovky.	Remote access, support and screen sharing.	Nástroje
+Vývoj	Notepad++	Notepad++.Notepad++	Editor textu a kódu se zvýrazněním syntaxe.	Text and code editor with syntax highlighting.	Vývoj
+Vývoj	Visual Studio Code	Microsoft.VisualStudioCode	Editor zdrojového kódu s rozšířeními a laděním.	Source code editor with extensions and debugging.	Vývoj
+Vývoj	VSCodium	VSCodium.VSCodium	Komunitní sestavení editoru postaveného na Code - OSS.	Community-built editor based on Code - OSS.	Vývoj
+Vývoj	Sublime Text 4	SublimeHQ.SublimeText.4	Editor textu a kódu s hromadnými úpravami výběru.	Text and code editor with multiple selections.	Vývoj
+Vývoj	Git	Git.Git	Distribuovaná správa verzí zdrojového kódu.	Distributed version control for source code.	Vývoj
+Vývoj	GitHub Desktop	GitHub.GitHubDesktop	Grafické ovládání repozitářů Git a spolupráce na GitHubu.	Graphical Git repository and GitHub workflow client.	Vývoj
+Vývoj	Python 3.14	Python.Python.3.14	Interpret a nástroje pro vývoj v Pythonu 3.14.	Interpreter and tools for Python 3.14 development.	Vývoj
+Vývoj	Node.js LTS	OpenJS.NodeJS.LTS	Dlouhodobě podporované běhové prostředí pro JavaScript.	Long-term support JavaScript runtime.	Vývoj
+Běhová prostředí	OpenJDK 21 (Temurin)	EclipseAdoptium.Temurin.21.JDK	Nástroje Eclipse Temurin pro vývoj a spouštění aplikací Java 21.	Eclipse Temurin tools for developing and running Java 21 apps.	Vývoj
+Běhová prostředí	.NET Desktop Runtime 10	Microsoft.DotNet.DesktopRuntime.10	Běhové prostředí .NET 10 pro desktopové aplikace WPF a Windows Forms.	.NET 10 runtime for WPF and Windows Forms desktop apps.	Vývoj
+Běhová prostředí	Microsoft Visual C++ Redistributable (x64)	Microsoft.VCRedist.2015+.x64	Knihovny x64 pro aplikace sestavené ve Visual C++ 2015+.	x64 libraries for apps built with Visual C++ 2015+.	Vývoj
+Vývoj	WinSCP	WinSCP.WinSCP	Přenos souborů na servery přes SFTP, SCP a FTP.	Transfer server files over SFTP, SCP and FTP.	Vývoj
+Vývoj	PuTTY	PuTTY.PuTTY	Terminálový klient pro SSH, Telnet a sériové linky.	Terminal client for SSH, Telnet and serial connections.	Vývoj
+Vývoj	WinMerge	WinMerge.WinMerge	Porovnávání a slučování rozdílů mezi soubory a složkami.	Compare and merge differences between files and folders.	Vývoj
+Vývoj	R	RProject.R	Jazyk a nástroje pro statistiku a analýzu dat.	Language and tools for statistics and data analysis.	Vývoj
+Vývoj	Arduino IDE 2	ArduinoSA.IDE.stable	Vývoj, kompilace a nahrávání programů na desky Arduino.	Write, compile and upload programs to Arduino boards.	Vývoj
+Vývoj	PowerShell	Microsoft.PowerShell	Příkazové prostředí a skriptování pro automatizaci.	Command shell and scripting for automation.	Vývoj
+Hry	Steam	Valve.Steam	Nákup, instalace a správa knihovny her Steam.	Buy, install and manage games from your Steam library.	Hry
+Hry	Epic Games Launcher	EpicGames.EpicGamesLauncher	Správa, stahování a spouštění her z Epic Games Store.	Manage, download and launch Epic Games Store titles.	Hry
+Hry	GOG Galaxy	GOG.Galaxy	Klient pro instalaci a správu her z knihovny GOG.	Client for installing and managing the GOG game library.	Hry
+Komunikace	Trillian	CeruleanStudios.Trillian.EXE	Klient pro pracovní zprávy a týmový chat.	Client for workplace messaging and team chat.	Komunikace
+Média	iTunes	Apple.iTunes	Správa hudební knihovny a podporovaných zařízení Apple.	Manage a music library and supported Apple devices.	Média
+Média	K-Lite Codec Pack Standard	CodecGuide.K-LiteCodecPack.Standard	Balíček kodeků pro přehrávání běžných formátů videa a zvuku.	Codec pack for common video and audio formats.	Média
+Média	LAV Filters	Nevcairiel.LAVFilters	Dekodéry a filtry DirectShow pro zvuk a video.	DirectShow decoders and filters for audio and video.	Média
+Média	MediaMonkey	VentisMedia.MediaMonkey.2024	Správa rozsáhlé hudební knihovny, tagů a playlistů.	Manage large music libraries, tags and playlists.	Média
+Média	Shotcut	Meltytech.Shotcut	Střih videa na časové ose s filtry a exportem.	Timeline video editing with filters and export.	Média
+Grafika	Greenshot	Greenshot.Greenshot	Rychlé snímky obrazovky, anotace a kopírování.	Quick screenshots, annotation and copying.	Grafika
+3D tisk a CAD	Bambu Studio	Bambulab.Bambustudio	Příprava modelů a tiskových úloh pro 3D tiskárny.	Prepare models and print jobs for 3D printers.	3D tisk a CAD
+3D tisk a CAD	UltiMaker Cura	Ultimaker.Cura	Řezání 3D modelů a nastavení parametrů tisku.	Slice 3D models and configure print parameters.	3D tisk a CAD
+3D tisk a CAD	FreeCAD	FreeCAD.FreeCAD	Parametrické 3D modelování a technické výkresy.	Parametric 3D modeling and technical drawings.	3D tisk a CAD
+3D tisk a CAD	PrusaSlicer	Prusa3D.PrusaSlicer	Převod 3D modelů na vrstvy a tiskové instrukce.	Convert 3D models into layers and printer instructions.	3D tisk a CAD
+Dokumenty	CutePDF Writer	AcroSoftware.CutePDFWriter	Virtuální tiskárna pro ukládání dokumentů do PDF.	Virtual printer that saves documents as PDFs.	Dokumenty
+Dokumenty	Apache OpenOffice	Apache.OpenOffice	Sada pro tvorbu textů, tabulek, prezentací a kreseb.	Suite for documents, spreadsheets, slides and drawings.	Dokumenty
+Dokumenty	MiKTeX	MiKTeX.MiKTeX	Distribuce TeXu a LaTeXu pro sazbu dokumentů.	TeX and LaTeX distribution for document typesetting.	Dokumenty
+Poznámky a produktivita	Evernote	Evernote.Evernote	Poznámky, výstřižky a organizace zápisníků.	Notes, web clippings and notebook organization.	Dokumenty
+Úložiště	SugarSync	IPVanish.SugarSync	Cloudová synchronizace a sdílení vybraných složek.	Cloud synchronization and sharing for selected folders.	Úložiště
+Zabezpečení	1Password	AgileBits.1Password	Správce hesel, přístupových klíčů a týmových trezorů.	Manager for passwords, passkeys and shared vaults.	Zabezpečení
+Zabezpečení	SUPERAntiSpyware	SUPERAntiSpyware.SUPERAntiSpyware	Kontrola počítače na spyware a další nežádoucí software.	Scan the computer for spyware and unwanted software.	Zabezpečení
+Přístupnost	NVDA	NVAccess.NVDA	Odečítač obrazovky pro nevidomé a slabozraké uživatele.	Screen reader for blind and low-vision users.	Nástroje
+Síť a vzdálený přístup	Wireshark	WiresharkFoundation.Wireshark	Zachytávání a podrobná analýza síťových paketů.	Capture and analyze network packets.	Nástroje
+Síť a vzdálený přístup	Windows App	Microsoft.WindowsApp	Přístup ke vzdáleným plochám a cloudovým počítačům.	Connect to remote desktops and cloud PCs.	Nástroje
+Síť a vzdálený přístup	TightVNC	GlavSoft.TightVNC	Vzdálené ovládání obrazovky prostřednictvím protokolu VNC.	Remote control of a desktop using VNC.	Nástroje
+Síť a vzdálený přístup	UltraVNC	uvncbvba.UltraVNC	Klient a server pro vzdálený přístup přes VNC.	VNC client and server for remote access.	Nástroje
+Síť a vzdálený přístup	ZeroTier One	ZeroTier.ZeroTierOne	Virtuální privátní síť propojující vzdálená zařízení.	Virtual private network connecting remote devices.	Nástroje
+Disky a soubory	TeraCopy	CodeSector.TeraCopy	Kopírování souborů s frontou a ověřením přenosu.	File copying with a queue and transfer verification.	Nástroje
+Disky a soubory	WizTree	AntibodySoftware.WizTree	Rychlý přehled největších souborů a využití disku.	Quick overview of the largest files and disk usage.	Nástroje
+Síť a vzdálený přístup	Advanced IP Scanner	Famatech.AdvancedIPScanner	Vyhledávání zařízení a sdílených složek v místní síti.	Find devices and shared folders on a local network.	Nástroje
+Správa Windows	Glary Utilities	Glarysoft.GlaryUtilities	Sada nástrojů pro údržbu a správu systému Windows.	System maintenance and management tools for Windows.	Nástroje
+Správa Windows	CCleaner Slim	Piriform.CCleaner.Slim	Čištění dočasných souborů a dat aplikací.	Clean temporary files and application data.	Nástroje
+Virtualizace	VirtualBox	Oracle.VirtualBox	Vytváření a spouštění virtuálních počítačů.	Create and run virtual machines.	Nástroje
+Správa Windows	CPU-Z	CPUID.CPU-Z	Informace o procesoru, základní desce a paměti.	Inspect CPU, motherboard and memory information.	Nástroje
+Síť a vzdálený přístup	Parsec	Parsec.Parsec	Vzdálené připojení k počítači s důrazem na odezvu.	Low-latency remote access to a computer.	Nástroje
+Virtualizace	Docker Desktop	Docker.DockerDesktop	Spouštění a správa kontejnerů ve vývojovém prostředí.	Run and manage containers in a desktop development environment.	Vývoj
+Vývoj	Node.js 22	OpenJS.NodeJS.22	Běhové prostředí JavaScriptu a nástroje větve Node.js 22.	JavaScript runtime and tools from the Node.js 22 branch.	Vývoj
+Vývoj	Eclipse IDE for Java	EclipseFoundation.Eclipse.Java	Vývojové prostředí pro projekty v jazyce Java.	Development environment for Java projects.	Vývoj
+Vývoj	Cursor	Anysphere.Cursor	Editor zdrojového kódu s asistencí AI.	Source code editor with AI assistance.	Vývoj
+Poznámky a produktivita	Grammarly	Grammarly.Grammarly	Kontrola anglického pravopisu, gramatiky a stylu.	English spelling, grammar and style assistance.	Produktivita
+Asistenti AI	ChatGPT	OpenAI.ChatGPT	Desktopový přístup k asistentovi ChatGPT.	Desktop access to the ChatGPT assistant.	Produktivita
+Asistenti AI	Claude	Anthropic.Claude	Desktopový klient pro asistenta Claude.	Desktop client for the Claude assistant.	Produktivita
+Asistenti AI	Microsoft Copilot	Microsoft.Copilot	Desktopový přístup k asistentovi Microsoft Copilot.	Desktop access to the Microsoft Copilot assistant.	Produktivita
+Běhová prostředí	Microsoft VSTO Runtime	Microsoft.VSTOR	Komponenty pro spouštění řešení Office založených na VSTO.	Components for running VSTO-based Office solutions.	Běhová prostředí
+Běhová prostředí	Microsoft Edge WebView2 Runtime	Microsoft.EdgeWebView2Runtime	Zobrazení webového obsahu uvnitř aplikací Windows.	Render web content inside Windows applications.	Běhová prostředí
+Běhová prostředí	.NET Framework Runtime	Microsoft.DotNet.Framework.Runtime	Běhové prostředí pro aplikace používající .NET Framework.	Runtime for applications built on .NET Framework.	Běhová prostředí
+Běhová prostředí	.NET Desktop Runtime 8	Microsoft.DotNet.DesktopRuntime.8	Běhové prostředí .NET 8 pro desktopové aplikace WPF a Windows Forms.	.NET 8 runtime for WPF and Windows Forms desktop apps.	Běhová prostředí
+Běhová prostředí	ASP.NET Core Runtime 8	Microsoft.DotNet.AspNetCore.8	Běhové prostředí pro webové aplikace a API v ASP.NET Core 8.	Runtime for ASP.NET Core 8 web apps and APIs.	Běhová prostředí
+Běhová prostředí	.NET Desktop Runtime 9	Microsoft.DotNet.DesktopRuntime.9	Běhové prostředí .NET 9 pro desktopové aplikace WPF a Windows Forms.	.NET 9 runtime for WPF and Windows Forms desktop apps.	Běhová prostředí
+Běhová prostředí	ASP.NET Core Runtime 9	Microsoft.DotNet.AspNetCore.9	Běhové prostředí pro webové aplikace a API v ASP.NET Core 9.	Runtime for ASP.NET Core 9 web apps and APIs.	Běhová prostředí
+Běhová prostředí	ASP.NET Core Runtime 10	Microsoft.DotNet.AspNetCore.10	Běhové prostředí pro webové aplikace a API v ASP.NET Core 10.	Runtime for ASP.NET Core 10 web apps and APIs.	Běhová prostředí
+Běhová prostředí	Eclipse Temurin JDK 8	EclipseAdoptium.Temurin.8.JDK	Nástroje Eclipse Temurin pro vývoj a spouštění aplikací Java 8.	Eclipse Temurin tools for developing and running Java 8 apps.	Běhová prostředí
+Běhová prostředí	Eclipse Temurin JRE 8	EclipseAdoptium.Temurin.8.JRE	Prostředí Eclipse Temurin pro spouštění aplikací Java 8.	Eclipse Temurin runtime for running Java 8 apps.	Běhová prostředí
+Běhová prostředí	Amazon Corretto JDK 8	Amazon.Corretto.8.JDK	Nástroje Amazon Corretto pro vývoj a spouštění aplikací Java 8.	Amazon Corretto tools for developing and running Java 8 apps.	Běhová prostředí
+Běhová prostředí	Eclipse Temurin JDK 11	EclipseAdoptium.Temurin.11.JDK	Nástroje Eclipse Temurin pro vývoj a spouštění aplikací Java 11.	Eclipse Temurin tools for developing and running Java 11 apps.	Běhová prostředí
+Běhová prostředí	Eclipse Temurin JRE 11	EclipseAdoptium.Temurin.11.JRE	Prostředí Eclipse Temurin pro spouštění aplikací Java 11.	Eclipse Temurin runtime for running Java 11 apps.	Běhová prostředí
+Běhová prostředí	Amazon Corretto JDK 11	Amazon.Corretto.11.JDK	Nástroje Amazon Corretto pro vývoj a spouštění aplikací Java 11.	Amazon Corretto tools for developing and running Java 11 apps.	Běhová prostředí
+Běhová prostředí	Eclipse Temurin JDK 17	EclipseAdoptium.Temurin.17.JDK	Nástroje Eclipse Temurin pro vývoj a spouštění aplikací Java 17.	Eclipse Temurin tools for developing and running Java 17 apps.	Běhová prostředí
+Běhová prostředí	Eclipse Temurin JRE 17	EclipseAdoptium.Temurin.17.JRE	Prostředí Eclipse Temurin pro spouštění aplikací Java 17.	Eclipse Temurin runtime for running Java 17 apps.	Běhová prostředí
+Běhová prostředí	Amazon Corretto JDK 17	Amazon.Corretto.17.JDK	Nástroje Amazon Corretto pro vývoj a spouštění aplikací Java 17.	Amazon Corretto tools for developing and running Java 17 apps.	Běhová prostředí
+Běhová prostředí	Eclipse Temurin JRE 21	EclipseAdoptium.Temurin.21.JRE	Prostředí Eclipse Temurin pro spouštění aplikací Java 21.	Eclipse Temurin runtime for running Java 21 apps.	Běhová prostředí
+Běhová prostředí	Amazon Corretto JDK 21	Amazon.Corretto.21.JDK	Nástroje Amazon Corretto pro vývoj a spouštění aplikací Java 21.	Amazon Corretto tools for developing and running Java 21 apps.	Běhová prostředí
+Běhová prostředí	Eclipse Temurin JDK 25	EclipseAdoptium.Temurin.25.JDK	Nástroje Eclipse Temurin pro vývoj a spouštění aplikací Java 25.	Eclipse Temurin tools for developing and running Java 25 apps.	Běhová prostředí
+Běhová prostředí	Eclipse Temurin JRE 25	EclipseAdoptium.Temurin.25.JRE	Prostředí Eclipse Temurin pro spouštění aplikací Java 25.	Eclipse Temurin runtime for running Java 25 apps.	Běhová prostředí
+Běhová prostředí	Amazon Corretto JDK 25	Amazon.Corretto.25.JDK	Nástroje Amazon Corretto pro vývoj a spouštění aplikací Java 25.	Amazon Corretto tools for developing and running Java 25 apps.	Běhová prostředí
+Běhová prostředí	Amazon Corretto JRE 8	Amazon.Corretto.8.JRE	Prostředí Amazon Corretto pro spouštění aplikací Java 8.	Amazon Corretto runtime for running Java 8 apps.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2005 (x64)	Microsoft.VCRedist.2005.x64	Knihovny x64 pro aplikace sestavené ve Visual C++ 2005.	x64 libraries for apps built with Visual C++ 2005.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2005 (x86)	Microsoft.VCRedist.2005.x86	Knihovny x86 pro aplikace sestavené ve Visual C++ 2005.	x86 libraries for apps built with Visual C++ 2005.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2008 (x64)	Microsoft.VCRedist.2008.x64	Knihovny x64 pro aplikace sestavené ve Visual C++ 2008.	x64 libraries for apps built with Visual C++ 2008.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2008 (x86)	Microsoft.VCRedist.2008.x86	Knihovny x86 pro aplikace sestavené ve Visual C++ 2008.	x86 libraries for apps built with Visual C++ 2008.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2010 (x64)	Microsoft.VCRedist.2010.x64	Knihovny x64 pro aplikace sestavené ve Visual C++ 2010.	x64 libraries for apps built with Visual C++ 2010.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2010 (x86)	Microsoft.VCRedist.2010.x86	Knihovny x86 pro aplikace sestavené ve Visual C++ 2010.	x86 libraries for apps built with Visual C++ 2010.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2012 (x64)	Microsoft.VCRedist.2012.x64	Knihovny x64 pro aplikace sestavené ve Visual C++ 2012.	x64 libraries for apps built with Visual C++ 2012.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2012 (x86)	Microsoft.VCRedist.2012.x86	Knihovny x86 pro aplikace sestavené ve Visual C++ 2012.	x86 libraries for apps built with Visual C++ 2012.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2013 (x64)	Microsoft.VCRedist.2013.x64	Knihovny x64 pro aplikace sestavené ve Visual C++ 2013.	x64 libraries for apps built with Visual C++ 2013.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2013 (x86)	Microsoft.VCRedist.2013.x86	Knihovny x86 pro aplikace sestavené ve Visual C++ 2013.	x86 libraries for apps built with Visual C++ 2013.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2015+ (x86)	Microsoft.VCRedist.2015+.x86	Knihovny x86 pro aplikace sestavené ve Visual C++ 2015+.	x86 libraries for apps built with Visual C++ 2015+.	Běhová prostředí
+Běhová prostředí	Visual C++ Redistributable 2015+ (arm64)	Microsoft.VCRedist.2015+.arm64	Knihovny arm64 pro aplikace sestavené ve Visual C++ 2015+.	arm64 libraries for apps built with Visual C++ 2015+.	Běhová prostředí

@@ -1,0 +1,434 @@
+Katalog	Catalog
+Aktualizace	Updates
+Nastavení	Settings
+Protokol	Activity
+Nápověda	Help
+Aplikace	Application
+Kategorie	Categories
+Kategorie aplikace	Category
+Zdroj	Source
+Stav	Status
+Všechny aplikace	All apps
+Všechny kategorie	All categories
+Jen vybrané	Selected only
+Hledat název, popis nebo ID…	Search name, description or ID…
+Vybrat zobrazené	Select visible
+Zrušit výběr	Clear selection
+Přidat aplikaci	Add app
+Upravit	Edit
+Odebrat z katalogu	Remove entry
+Nainstalovat výběr	Install selection
+Vytvořit balíček EXE	Create EXE bundle
+Všechny sledované aplikace	All tracked apps
+Dostupné aktualizace	Available updates
+Nainstalované aplikace	Installed apps
+Neověřené aplikace	Unverified apps
+Zkontrolovat	Check now
+Aktualizovat dostupné	Install updates
+Odinstalovat WinGet	Uninstall (WinGet)
+Upravit sledování	Edit tracking
+Instalovaná	Installed
+Dostupná	Available
+Jazyk instalací a kontrola na pozadí	Installation language and background checks
+Preferovaný jazyk WinGet (např. cs-CZ)	Preferred WinGet locale (e.g. en-US)
+Plán kontroly a aktualizace	Check and update schedule
+Vypnuto	Off
+Kontrolovat při přihlášení a denně	Check at sign-in and daily
+Kontrolovat a instalovat dostupné aktualizace	Check and apply available updates
+Uložit nastavení	Save settings
+Exportovat profil	Export profile
+Importovat profil	Import profile
+Aplikace ve Windows	Windows apps
+Otevřít složku protokolů	Open log folder
+Získat App Installer	Get App Installer
+Prázdný jazyk ponechá výběr varianty na WinGetu. Naplánované úlohy používají váš účet a vyžadují přihlášení. Výsledek najdete v Aktualizacích a v protokolech. Vlastní zdroje verzí potřebují HTTPS, SHA-256 a ověřitelný podpis.	Leave the locale blank to let WinGet choose. Scheduled tasks run under your account while you are signed in. See Updates and the logs for results. Custom version feeds require HTTPS, SHA-256 and a verifiable signature.
+Zastavit frontu	Stop queue
+Spustit znovu	Run again
+Složka protokolů	Log folder
+Vyhledat ve WinGet	Search WinGet
+Použít vybranou aplikaci	Use selected app
+Zpět	Back
+Výsledky pocházejí z komunitního katalogu Windows Package Manager.	Results come from the Windows Package Manager community catalog.
+ID ve WinGetu	WinGet ID
+Název instalačního balíčku	Installer bundle name
+Moje aplikace	My apps
+Přibalit také vlastní instalátory z HTTPS a zdrojů verzí	Also bundle custom HTTPS and version-feed installers
+Místní instalátory a vlastní soubory se vkládají vždy. Záznamy WinGet se stahují při spuštění balíčku a potřebují internet a App Installer. Vlastní webové instalátory lze přibalit ve verzi dostupné při exportu.	Local installers and custom files are always bundled. WinGet apps download at runtime and require internet access and App Installer. Custom online installers can be embedded at the version available during export.
+Uložit a vytvořit EXE	Save and build EXE
+Vybráno %d z %d    •    Zobrazeno %d	Selected %d of %d    •    Showing %d
+Aktualizace: %d	Updates: %d
+Poslední kontrola: 	Last checked: 
+Kontrola WinGetu zaznamenala chybu	WinGet check encountered an error
+Úloha probíhá…	Working…
+Místní soubor	Local file
+Zdroj verzí	Version feed
+Změnu nelze uložit. 	Unable to save the change. 
+Položku se nepodařilo otevřít.	Unable to open the item.
+Zadejte kód jazyka, například cs-CZ, nebo pole ponechte prázdné.	Enter a locale such as en-US or leave the field blank.
+Povolit automatickou instalaci aktualizací u všech sledovaných aplikací? Případné licenční smlouvy obslouží WinGet.	Apply updates automatically to all tracked apps? WinGet will handle any license terms.
+Nastavení uloženo.	Settings saved.
+Nepodařilo se vrátit plán do předchozího stavu. 	Unable to restore the previous schedule. 
+Nahradit katalog a výběr položkami z profilu (%d aplikací)?	Replace the catalog and selection with the profile (%d apps)?
+Profil importován.	Profile imported.
+ Plán nyní pouze kontroluje aktualizace.	 The schedule now checks for updates without installing them.
+Profil exportován.	Profile exported.
+Profil Kamdar (*.json)	Kamdar profile (*.json)
+Označte aplikaci k odebrání.	Select the app to remove.
+Odebrat položku „%s“ z katalogu?	Remove “%s” from the catalog?
+Položka odebrána.	Entry removed.
+Označte aplikaci.	Select an app.
+Zaškrtněte aplikace, které mají být v balíčku.	Select the apps to include in the bundle.
+Fronta se zastaví po dokončení právě běžící instalace.	The queue will stop when the current install finishes.
+Počkejte na dokončení aktuální úlohy.	Wait for the current task to finish.
+Úloha skončila s chybou.	The task ended with an error.
+V katalogu teď není žádná sledovaná aplikace.	The catalog has no tracked apps.
+Kontrola aktualizací sledovaných aplikací.	Checking for updates to tracked apps.
+Kontrola dokončena.	Check complete.
+Nainstalovat nebo aktualizovat %d aplikací? Spuštěním souhlasíte s licenčními podmínkami dodavatelů, které WinGet přijme během instalace.	Install or update %d apps? By proceeding you accept the publishers' license terms that WinGet accepts during setup.
+Zkontrolovat sledované aplikace a nainstalovat jejich dostupné aktualizace?	Check tracked apps and install their available updates?
+Označte aplikaci se zdrojem WinGet. Vlastní aplikace lze odinstalovat v Nastavení Windows.	Select an app from WinGet. Use Windows Settings to uninstall custom apps.
+Odinstalovat aplikaci „%s“ z Windows?	Uninstall “%s” from Windows?
+Vyberte aplikace v katalogu.	Select apps in the catalog.
+Obnovuji přehled aktualizací.	Refreshing the update list.
+Nelze uložit přehled: 	Unable to save the update list: 
+Zadejte název balíčku do 256 bajtů.	Enter a bundle name up to 256 bytes.
+Instalační balíček (*.exe)	Installer bundle (*.exe)
+Název instalačního balíčku musí končit příponou .exe.	The bundle name must end in .exe.
+Vytvářím instalační balíček s %d aplikacemi.	Building an installer bundle with %d apps.
+Uloženo: 	Saved: 
+Balíček byl vytvořen.	Bundle created.
+Balíček je připraven ke spuštění.	The bundle is ready to run.
+Instalační balíček	Installer bundle
+Balíček: 	Bundle: 
+Nelze otevřít okno. 	Unable to open the window. 
+Windows nevytvořil okno aplikace.	Windows did not create the application window.
+Probíhá úloha. Počkejte na její dokončení nebo zastavte frontu v protokolu.	A task is running. Wait for it to finish or stop the queue from Activity.
+Hromadná instalace a aktualizace aplikací pro Windows	Bulk app installation and updates for Windows
+Přidat aplikaci do katalogu	Add an app to the catalog
+Upravit záznam aplikace	Edit catalog entry
+Zdroj instalace	Installation source
+Přímá adresa HTTPS	Direct HTTPS URL
+HTTPS zdroj verzí	HTTPS version feed
+Název aplikace	Application name
+Verze (volitelné)	Version (optional)
+Sledovat aktualizace	Track updates
+Uložit aplikaci	Save app
+Přesné ID balíčku WinGet	Exact WinGet package ID
+Najít ve WinGet	Find in WinGet
+Například VideoLAN.VLC nebo Notepad++.Notepad++. Prázdná verze dovolí instalovat aktuální verzi. Vyplněná verze omezuje aktualizaci na zadané vydání.	For example, VideoLAN.VLC or Notepad++.Notepad++. Leave the version blank for the current release, or enter a version to pin it.
+Cesta k instalátoru	Installer path
+HTTPS adresa instalačního souboru	HTTPS URL of the installer
+HTTPS adresa JSON zdroje verzí	HTTPS URL of the JSON version feed
+Vybrat soubor…	Browse files…
+Typ instalátoru	Installer type
+Název v seznamu aplikací Windows	Name in the Windows app list
+Otisk podpisového certifikátu (volitelné)	Signing certificate thumbprint (optional)
+Otisk certifikátu vydavatele (povinné)	Publisher certificate thumbprint (required)
+Zdroj JSON vrací version, url a sha256. Pro EXE uveďte argumenty pro tichý režim a potlačení restartu. Jeden argument patří na jeden řádek.	The JSON feed returns version, url and sha256. For EXE installers, enter silent and no-restart arguments, one per line.
+SHA-256 instalačního souboru	Installer SHA-256
+Spočítat	Calculate
+Pro EXE zadejte jeden argument na řádek. MSI má tichý režim a potlačení restartu vestavěné. Detekce používá přesný název uvedený ve Windows.	For EXE, enter one argument per line. MSI runs silently without a restart. Detection uses the exact name shown by Windows.
+Argumenty instalátoru (jeden na řádek)	Installer arguments (one per line)
+Instalační soubory (*.exe; *.msi)	Installer files (*.exe; *.msi)
+Nejprve vyberte místní instalátor.	Choose a local installer first.
+SHA-256 vypočten.	SHA-256 calculated.
+Vyberte cestu k místnímu instalátoru.	Choose the path to a local installer.
+Zvolený místní instalátor není dostupný.	The selected local installer is unavailable.
+Aplikace uložena.	App saved.
+Zadejte název aplikace nebo její ID.	Enter an application name or ID.
+WinGet search skončil s kódem 0x%08X. %s	WinGet search returned code 0x%08X. %s
+Nalezeno %d balíčků.	Found %d packages.
+Označte výsledek hledání.	Select a search result.
+Aplikace už je v katalogu.	The app is already in the catalog.
+Naplánovaná kontrola aktualizací.	Scheduled update check.
+Balíček se nepodařilo otevřít. 	Unable to open the bundle. 
+Katalog se nepodařilo načíst. 	Unable to open the catalog. 
+Nenainstalováno	Not installed
+Aktuální	Up to date
+K aktualizaci	Update available
+Nainstalováno	Installed
+Připnutá verze	Pinned version
+Neověřeno	Unverified
+Hotovo: %d    Přeskočeno: %d    Chyby: %d    Vyžaduje restart: %d	Done: %d    Skipped: %d    Errors: %d    Restart required: %d
+Chybí název pro detekci.	Missing detection name.
+Čísla verzí nelze spolehlivě porovnat.	The version numbers cannot be compared reliably.
+Zjišťuji aktuální stav vybraných aplikací.	Checking the selected apps.
+Zastaveno. Již provedené změny zůstávají v systému.	Stopped. Completed changes remain in place.
+Stav aktualizace se nepodařilo ověřit.	Unable to verify update status.
+Stav nelze ověřit.	Unable to verify app status.
+Přílohy: zkopírováno %d, ponecháno %d.	Attachments: copied %d, kept %d existing.
+Přílohy nelze dokončit: 	Could not finish copying attachments: 
+Chyba: 	Error: 
+Hotovo	Done
+Bez změny	No change
+Hotovo. Dokončení vyžaduje ruční restart.	Done. Restart Windows manually to finish.
+Instalace vyžaduje restart. Po restartu spusťte balíček znovu.	Installation requires a restart. Run the bundle again afterward.
+kořen aplikace nelze určit	unable to find the application root
+WinGet skončil s kódem 0x%08X (%s)	WinGet returned code 0x%08X (%s)
+vlastní instalátor odinstalujte v Nastavení Windows	use Windows Settings to uninstall custom apps
+nelze ověřit verzi nainstalované aplikace	unable to verify the installed version
+nelze ověřit nainstalovanou verzi	unable to verify the installed version
+instalátor ohlásil zahájený restart	the installer reported that Windows is restarting
+instalátor skončil s kódem %d	installer returned code %d
+chybí vložený instalátor	missing embedded installer
+instalátor musí být běžný soubor	installer must be a regular file
+Prohlížeče	Browsers
+Komunikace	Communication
+Média	Media
+Grafika	Graphics
+Dokumenty	Documents
+Úložiště	Storage and sync
+Zabezpečení	Security
+Nástroje	Utilities
+Vývoj	Development
+Hry	Gaming
+3D tisk a CAD	3D printing and CAD
+Produktivita	Productivity
+Běhová prostředí	Runtimes
+Archivy	Archives
+Disky a soubory	Disks and files
+Síť a vzdálený přístup	Networking and remote access
+Přístupnost	Accessibility
+Správa Windows	Windows management
+Virtualizace	Virtualization
+Poznámky a produktivita	Notes and productivity
+Asistenti AI	AI assistants
+Vlastní	Custom
+Instalace z katalogu WinGet (%s).	Install from the WinGet catalog (%s).
+Vlastní místní instalátor ve formátu %s.	Custom local %s installer.
+Přímé stažení instalátoru %s přes HTTPS.	Download the %s installer directly over HTTPS.
+Instalátor %s s automatickým zjišťováním verze.	%s installer with automatic version detection.
+doplňte platný název, kategorii a případně verzi bez mezer	enter a valid name, category and optional version without spaces
+popis musí být na jednom řádku a do 420 bajtů	a description must be on one line and at most 420 bytes
+neplatná vložená položka	invalid embedded entry
+zadejte přesné ID balíčku WinGet, například VideoLAN.VLC	enter the exact WinGet package ID, such as VideoLAN.VLC
+zvolte typ EXE nebo MSI	choose installer type EXE or MSI
+EXE vyžaduje argumenty pro tichou instalaci	EXE requires silent installation arguments
+neplatný argument instalátoru	invalid installer argument
+MSI přijímá pouze vlastnosti ve tvaru KLÍČ=hodnota bez nastavení restartu	MSI accepts properties written as KEY=value, excluding restart settings
+otisk certifikátu musí mít 40 hexadecimálních znaků	the certificate thumbprint must have 40 hexadecimal characters
+vyberte místní soubor odpovídajícího typu	choose a local file matching the installer type
+zadejte platnou adresu HTTPS	enter a valid HTTPS URL
+neznámý typ zdroje	unknown source type
+zdroj verzí vyžaduje otisk certifikátu a název aplikace z Windows	a version feed requires a certificate thumbprint and the app name shown by Windows
+zadejte SHA-256 o délce 64 hexadecimálních znaků	enter a 64-character hexadecimal SHA-256
+příliš mnoho položek (limit 1 000)	too many entries (limit 1,000)
+nepodporovaný formát profilu nebo kód jazyka	unsupported profile format or locale
+výběr obsahuje neznámou nebo duplicitní položku	the selection includes an unknown or duplicate app
+soubor překračuje maximální velikost	the file exceeds the maximum size
+neplatný jazyk rozhraní	invalid interface language
+neplatný režim plánování	invalid scheduling mode
+seznam položek balíčku je příliš velký	the bundle manifest is too large
+Windows nevrátil platnou složku LocalAppData	Windows did not provide a valid LocalAppData folder
+WinGet není dostupný. Nainstalujte nebo aktualizujte App Installer z Microsoft Storu a povolte alias winget.exe	WinGet is unavailable. Install or update App Installer from the Microsoft Store and enable the winget.exe alias.
+Windows uvádí více složek aplikace. Zadejte její kořen ručně.	Windows reports multiple folders for this app. Enter the application root manually.
+Windows neuvádí kořen aplikace. Zadejte jej v nastavení vlastních souborů.	Windows does not report an application root. Enter one in the custom file settings.
+na tomto počítači už probíhá kontrola nebo instalace Kamdar Installeru	Kamdar Installer is already checking or installing apps on this computer
+nelze identifikovat uživatele v Plánovači úloh	unable to identify the user in Task Scheduler
+neplatný kořen aplikace nebo název pro detekci	invalid application root or detection name
+nejvýše 100 připojených položek na aplikaci	maximum 100 attachments per app
+cíl musí být relativní cesta uvnitř zvoleného kořene	the destination must be relative to the selected root
+příloha vyžaduje místní soubor nebo složku	the attachment requires a local file or folder
+neplatná vložená příloha	invalid embedded attachment
+neplatný obsah vložené přílohy	invalid embedded attachment contents
+příliš mnoho položek uvnitř příloh	too many entries in the attachments
+příloha musí být běžný soubor	the attachment must be a regular file
+příloha se během čtení změnila	the attachment changed during reading
+příloha přesahuje 4 GiB	the attachment exceeds 4 GiB
+nesouhlasí SHA-256 přílohy	attachment SHA-256 mismatch
+kořen aplikace musí být absolutní cesta	application root must be an absolute path
+neplatná cílová cesta	invalid destination path
+cíl je odkaz nebo má jiný typ souboru	the destination is a link or has a different file type
+odmítnuté přesměrování stahování	download redirect rejected
+je vyžadováno HTTPS	HTTPS is required
+zdroj verzí neobsahuje platná pole version, url a sha256	version feed does not contain valid version, url and sha256 fields
+instalátor je prázdný nebo přesahuje 4 GiB	installer is empty or exceeds 4 GiB
+vyberte běžný soubor	choose a regular file
+instalátor přesahuje 4 GiB	installer exceeds 4 GiB
+vyberte alespoň jednu aplikaci	select at least one app
+balíček musí mít jiné umístění než správce	choose a different path for the bundle and the manager
+Vkládám do balíčku: 	Bundling: 
+Přibaluji vlastní soubory: 	Bundling custom files: 
+balíček přesahuje 20 GiB	the bundle exceeds 20 GiB
+balíček má poškozenou hlavičku	the bundle header is damaged
+neplatný formát instalačního balíčku	invalid installer bundle format
+balíček obsahuje duplicitní soubor	the bundle contains a duplicate file
+balíček obsahuje neočekávané soubory	the bundle contains unexpected files
+Neshodují se žádné aplikace.	No apps match.
+% d vybráno	% d selected
+Podrobnosti	Details
+Krátký popis (CZ)	Short description (CZ)
+Krátký popis (EN)	Short description (EN)
+Vlastní soubory	Custom files
+Přidat soubor	Add file
+Přidat složku	Add folder
+Zdrojový soubor nebo složka	Source file or folder
+Cíl vůči kořeni aplikace	Destination relative to app root
+Přepsat existující soubor	Replace existing files
+Odebrat	Remove
+Uložit přílohu	Save attachment
+Uložit vlastní soubory	Save custom files
+Všechny soubory (*.*)	All files (*.*)
+Vyberte složku	Choose a folder
+Vyberte přílohu v seznamu.	Select an attachment from the list.
+Soubor nebo složka už nejsou dostupné.	The file or folder is no longer available.
+Cesta musí vést uvnitř kořene aplikace, například config\settings.ini nebo Interface\AddOns\MůjAddon.	The path must be inside the app root, e.g. config\settings.ini or Interface\AddOns\MyAddon.
+Cílový kořen aplikace (prázdný = podle Windows)	Destination app root (blank = detect from Windows)
+Přesný název v registru (volitelné)	Exact registry display name (optional)
+Nastavte kořen např. %APPDATA%\Program nebo C:\Hry\WoW. Prázdné pole zkusí údaj z Windows.	Enter a root such as %APPDATA%\App or C:\Games\WoW. Leave it blank to try the Windows registry.
+Přepsání	Overwrite
+Ano	Yes
+Ponechat	Keep
+Cesta je neplatná. Zadejte úplnou cestu nebo podporovanou proměnnou Windows.	Invalid path. Enter a full path or a supported Windows folder variable.
+Přílohy se vloží do balíčku jako čitelné soubory. Chcete pokračovat?	Attachments are included in the bundle as readable files. Continue?
+Cíl	Destination
+Vyberte umístění vlastního souboru.	Choose the destination of the custom file.
+Přílohy (%d)	Attachments (%d)
+Přidat nebo upravit soubory	Add or edit files
+Název a popis na kartě	Card name and description
+Kliknutím na kartu přidáte položku do výběru. Enter otevře úpravy.	Click a card to toggle selection. Press Enter to edit.
+Cílová složka	Destination folder
+Vybrat složku…	Browse folders…
+V kořeni přepíšete soubor pouze při zapnuté volbě přepsání.	Existing files are replaced only when overwrite is enabled.
+Skupina obsahuje %d aplikací.	This category contains %d apps.
+Výběr složky se nepodařilo otevřít.	Unable to open the folder picker.
+Vybraná složka nemá místní cestu.	The selected folder has no local path.
+Použít popisy	Use descriptions
+Použít vlastní soubory	Use custom files
+duplicitní cíl přílohy: %s	duplicate attachment destination: %s
+Pracovní kopii Plánovače nelze obnovit. Uložte plán znovu v Nastavení.	Unable to refresh the scheduled executable. Save the schedule again in Settings.
+Vlastní soubory včetně licenčních klíčů může příjemce z výsledného EXE přečíst.	The bundle recipient can read custom files, including license keys, from the EXE.
+Popis	Description
+Podpis balíčků	Bundle signing
+Otisk podpisového certifikátu (Current User → Personal)	Code signing certificate thumbprint (Current User → Personal)
+Cesta k SignTool z Windows SDK (volitelné)	Path to SignTool from the Windows SDK (optional)
+Nástroj SignTool (signtool.exe)	SignTool (signtool.exe)
+Server časových razítek (HTTPS)	Timestamp server (HTTPS)
+S prázdným otiskem se balíčky vytvářejí bez podpisu. Po zadání otisku se výsledný EXE podepíše a ověří ještě před uložením.	Leave the thumbprint blank to build unsigned bundles. Enter a thumbprint to sign and verify each EXE before saving it.
+Výsledný EXE se podepíše nastaveným certifikátem.	The resulting EXE will be signed with the configured certificate.
+Výsledný EXE bude bez podpisu. Podepisování lze zapnout v Nastavení.	The resulting EXE will be unsigned. Bundle signing is available in Settings.
+Podepisuji hotový balíček…	Signing the finished bundle…
+Podpis balíčku byl ověřen.	Bundle signature verified.
+SignTool nebyl nalezen. Zadejte cestu k nástroji z Windows SDK.	SignTool was not found. Enter the path to the tool from the Windows SDK.
+zadejte úplnou cestu k souboru signtool.exe	enter the full path to signtool.exe
+zadejte HTTPS adresu serveru časových razítek	enter the HTTPS URL of the timestamp server
+SignTool nepodepsal balíček	SignTool could not sign the bundle
+SignTool neověřil podpis s časovým razítkem	SignTool could not verify the timestamped signature
+neplatná struktura Windows EXE	invalid Windows EXE structure
+v dokončeném EXE chybí instalační data	the finished EXE is missing its installer data
+balíček je příliš velký pro vložený podpis Authenticode	the bundle is too large for an embedded Authenticode signature
+soubor neobsahuje vložený podpis Authenticode	the file does not have an embedded Authenticode signature
+Z webu (EXE/MSI)	From the web (EXE/MSI)
+Odkaz na instalátor (HTTPS)	Installer link (HTTPS)
+Pokročilé nastavení	Advanced settings
+Jednoduchý režim	Simple mode
+Znovu načíst údaje	Refresh installer details
+Vložte přímý odkaz na EXE nebo MSI. Lze použít i stránku s jediným přímým odkazem na instalátor.	Paste a direct EXE or MSI link. A web page with a single direct installer link also works.
+Načíst a uložit	Fetch and save
+Spustit EXE s instalačním průvodcem	Run EXE with its setup wizard
+Pro tichou instalaci EXE zadejte přepínače výrobce, jeden na řádek. Pro běžnou instalaci zapněte průvodce. MSI má tichý režim vestavěný.	For silent EXE installation, enter the vendor's switches, one per line. Use the wizard for interactive setup. MSI has built-in silent installation.
+Zadejte název aplikace.	Enter the application name.
+Stahuji instalátor a načítám údaje…	Downloading the installer and reading its details…
+Údaje instalátoru načteny.	Installer details loaded.
+Tichá instalace	Silent installation
+Instalační průvodce	Setup wizard
+Instalační průvodce vyžaduje ruční spuštění aktualizace.	This installer requires a manually started update.
+Čekám na dokončení instalačního průvodce…	Waiting for the setup wizard to finish…
+instalační průvodce je dostupný jen pro vlastní soubory EXE	the setup wizard is available only for custom EXE files
+neplatný název vydavatele	invalid publisher name
+odkaz nevrátil instalační soubor EXE ani MSI	the link did not return an EXE or MSI installer
+odkaz nevrátil spustitelný soubor EXE	the link did not return a runnable EXE file
+na stránce není přímý odkaz na EXE nebo MSI	the page contains no direct EXE or MSI link
+na stránce je více instalátorů; zkopírujte přímý odkaz na požadovaný EXE nebo MSI	the page has multiple installers; copy the direct link to the EXE or MSI you want
+stránku nelze zpracovat; použijte přímo odkaz na EXE nebo MSI	the page cannot be processed; use a direct EXE or MSI link
+stránka nevede přímo k instalátoru; použijte odkaz na EXE nebo MSI	the page does not lead directly to an installer; use an EXE or MSI link
+Windows nepřečetl údaje instalátoru.	Windows could not read the installer's details.
+Windows nemohl ověřit podpis instalátoru (%s).	Windows could not verify the installer signature (%s).
+Windows nevrátil platný otisk vydavatele.	Windows did not return a valid publisher thumbprint.
+Windows nespustil instalační soubor	Windows did not start the installer
+Přenosná složka	Portable folder
+Přenosná aplikace kopírovaná ze složky.	Portable app deployed by copying a folder.
+neplatná konfigurace přenosné složky	invalid portable folder configuration
+pro zástupce vyberte EXE uvnitř přenosné složky	select an EXE within the portable folder for the shortcut
+v balíčku chybí EXE pro zástupce	the bundle is missing the EXE for the shortcut
+vyberte cílovou složku pro přenosnou aplikaci	choose a destination for the portable app
+zdroj a cíl přenosné aplikace se nesmí překrývat	the portable source and destination must not overlap
+Přenosná složka: zkopírováno %d, ponecháno %d.	Portable folder: %d copied, %d kept.
+Přibaluji přenosnou složku: 	Packing portable folder: 
+Vytvoření zástupce selhalo.	Shortcut creation failed.
+Vyberte soubor EXE nebo MSI.	Choose an EXE or MSI file.
+Zdrojový soubor nebo složka se změnily.	The source file or folder changed.
+Načítám údaje místního instalátoru…	Reading local installer details…
+Zdrojová složka přenosné aplikace	Portable application source folder
+Cílová složka	Destination folder
+Přepsat existující soubory	Overwrite existing files
+Přidat zástupce do nabídky Start	Add a Start menu shortcut
+Relativní cesta k hlavnímu EXE pro zástupce	Relative path to the main EXE for the shortcut
+Vybrat hlavní EXE…	Choose main EXE…
+Nejdřív vyberte zdrojovou složku.	Choose a source folder first.
+Výsledný balíček obsahuje celou složku. Instalace soubory zkopíruje do cíle.	The bundle contains the whole folder. Installation copies it to the destination.
+Vyberte nebo přetáhněte soubor EXE či MSI. Údaje se načtou při uložení.	Choose or drop an EXE or MSI file. Its details are read when you save.
+Přetáhněte soubor EXE, MSI nebo přenosnou složku.	Drop an EXE, MSI, or portable folder.
+Zaškrtnout označené	Check highlighted
+Odškrtnout označené	Uncheck highlighted
+Zrušit všechna zaškrtnutí	Clear all checkmarks
+Instalační sestavy	Install presets
+Vrátit změnu	Undo change
+Označte řádky v katalogu.	Highlight catalog rows first.
+Odebrat z katalogu označené položky (%d)?	Remove the highlighted entries (%d) from the catalog?
+Odebráno z katalogu: %d	Removed from catalog: %d
+Změna katalogu vrácena.	Catalog change undone.
+Přesunuto do kategorie „%s“: %d	Moved into “%s”: %d
+Načtením sestavy zaškrtnete její aplikace v aktuálním katalogu.	Loading a preset checks its applications in the current catalog.
+Název sestavy	Preset name
+Počet aplikací	Number of apps
+Název pro uložení aktuálního výběru	Name for saving the current selection
+Uložit výběr	Save selection
+Načíst sestavu	Load preset
+Smazat sestavu	Delete preset
+Zadejte název sestavy.	Enter a preset name.
+Nejdřív zaškrtněte aplikace pro sestavu.	Check the apps to include in the preset first.
+Přepsat sestavu „%s“?	Overwrite preset “%s”?
+Sestava uložena.	Preset saved.
+Označte sestavu.	Select a preset.
+Načtená sestava „%s“: %d aplikací	Loaded “%s”: %d apps
+Smazat sestavu „%s“?	Delete preset “%s”?
+Sestava smazána.	Preset deleted.
+Zopakovat neúspěšné	Retry failed
+Zaškrtnuto %d z %d    •    Zobrazeno %d	Checked %d of %d    •    Showing %d
+Stejný zdroj používá „%s“. Aktualizovat tento záznam?	“%s” uses this source. Update that entry?
+Tento zdroj už v katalogu mají jiné položky. Upravte přímo odpovídající záznam.	Other entries already use this source. Edit the intended entry directly.
+Otevřít úplnou nápovědu	Open the complete guide
+Otevřít složku instalátoru	Open installer folder
+Složka nápovědy není dostupná.	The help folder is unavailable.
+Při instalaci hledat aktuální verzi na tomto odkazu	Look for the latest version at install time
+Vložte HTTPS adresu EXE, MSI nebo stránky ke stažení. U seznamu verzí ponechte zapnuté hledání aktuální verze.	Enter the HTTPS address of an EXE, MSI or download page. For a release list, leave latest-version search enabled.
+Kam zkopírovat aplikaci na tomto počítači (volitelné)	Where to copy the app on this computer (optional)
+Zdroj je složka s připravenou aplikací. Kamdar ji uloží do Zdroje a při instalaci zkopíruje její obsah do vybraného cíle. Prázdné pole použije %LOCALAPPDATA%\Programs\NázevAplikace.	The source folder contains the ready-to-run app. Kamdar saves it in Zdroje and copies its contents to the destination on installation. Leave blank for %LOCALAPPDATA%\Programs\ApplicationName.
+Kořen aplikace (volitelné ruční určení)	Application root (optional override)
+Nechte prázdné pro automatické zjištění. Pokud Windows složku neurčí, správce se zeptá při instalaci.	Leave blank for automatic discovery. If Windows cannot identify the application folder, Kamdar will ask during installation.
+Cesta musí vést uvnitř kořene aplikace, například i_view64.ini nebo Plugins\MojeRozsireni.	The path must stay inside the application folder, for example i_view64.ini or Plugins\MyExtension.
+%s: Otevřít instalačního průvodce a vybrat složku, pokud to vydavatel umožňuje?	%s: Open the installer wizard to choose a folder if the publisher allows it?
+%s: Vybrat vlastní instalační složku? Zrušením výběru složky se použije výchozí umístění nebo instalační průvodce.	%s: Choose a custom installation folder? Cancel the folder picker to use the default or the installer wizard.
+%s: Vyberte instalační složku	%s: Choose the installation folder
+%s: Vyberte skutečnou složku aplikace pro vlastní soubory	%s: Choose the installed application folder for custom files
+%s Vyberte ji při opakování neúspěšných položek.	%s Select it when retrying failed entries.
+Windows uvádí více složek aplikace.	Windows reports more than one application folder.
+Windows neuvádí jednoznačnou instalační složku aplikace.	Windows did not report a unique application installation folder.
+Katalog byl přenesen. Některé původní soubory chybějí. Vyberte je znovu v úpravách aplikace.	The catalog was migrated. Some original files are missing. Re-select them when editing their applications.
+Profil s vlastními soubory uložte vedle Kamdar Installeru. Při přenosu přiložte i složku Zdroje.	Save a profile with custom files next to Kamdar Installer. Copy the Zdroje folder when moving it.
+na stránce není přímý odkaz na EXE nebo MSI	The page has no direct EXE or MSI link.
+na stránce je více instalátorů; zkopírujte přímý odkaz na požadovaný EXE nebo MSI	The page has multiple installers. Copy a direct URL for the required EXE or MSI.
+web změnil formát instalátoru; znovu načtěte údaje v katalogu	The web installer format changed. Refresh the installer details in the catalog.
+webový zdroj vrátil starší verzi; ověřte odkaz v katalogu	The web source returned an older version. Check the URL in the catalog.
+novou verzi webového instalátoru bez ověřeného vydavatele je potřeba potvrdit při ručním spuštění	Confirm the new web installer with no verified publisher in a manual run.
+změnil se typ instalačního průvodce; znovu načtěte údaje v katalogu	The installer technology changed. Refresh the installer details in the catalog.
+Opakuji kopírování vlastních souborů.	Retrying custom file deployment.
+Windows nepovolil zápis do složky aplikace. Spusťte správce nebo balíček s odpovídajícím oprávněním	Windows denied access to the application folder. Run the manager or bundle with suitable permissions
+Chcete zvolit umístění jednotlivých aplikací?	Would you like to choose the location for individual applications?
+Ano – nabídnout volbu pro jednotlivé aplikace	Yes – offer a choice for each application
+Ne – použít výchozí režim vydavatele nebo nastavení z katalogu	No – use vendor defaults or the catalog settings
+Storno – nespouštět instalaci	Cancel – do not start installation
+Spuštěním souhlasíte s licenčními podmínkami, které WinGet přijme během instalace.	By starting, you agree to the terms accepted by WinGet during installation.
+%s: Byl stažen nový soubor bez dříve ověřeného podpisu vydavatele. Potvrďte jen tehdy, pokud tomuto zdroji důvěřujete.	%s: A new file was downloaded without the previously verified publisher signature. Confirm only if you trust this source.
+Ukládám vlastní zdroje vedle instalátoru.	Saving custom source files beside the installer.
