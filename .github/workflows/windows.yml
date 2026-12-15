@@ -1,0 +1,90 @@
+name: Windows build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      sign:
+        description: Sign the binaries using Azure Artifact Signing
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Test
+        run: go test -buildvcs=false ./...
+      - name: Build Windows executables
+        env:
+          GOOS: windows
+          CGO_ENABLED: "0"
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          $env:GOARCH = "amd64"
+          go build -buildvcs=false -trimpath -ldflags "-H=windowsgui -s -w" -o dist/Kamdar-Installer-x64.exe .
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $env:GOARCH = "arm64"
+          go build -buildvcs=false -trimpath -ldflags "-H=windowsgui -s -w" -o dist/Kamdar-Installer-arm64.exe .
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v7
+        with:
+          name: kamdar-windows-unsigned
+          path: dist/*.exe
+          if-no-files-found: error
+
+  sign:
+    if: github.event_name == 'workflow_dispatch' && inputs.sign
+    needs: build
+    runs-on: windows-latest
+    environment: code-signing
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: kamdar-windows-unsigned
+          path: dist
+      - uses: azure/login@v3
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      - uses: azure/artifact-signing-action@v2
+        with:
+          endpoint: ${{ vars.SIGNING_ENDPOINT }}
+          signing-account-name: ${{ vars.SIGNING_ACCOUNT }}
+          certificate-profile-name: ${{ vars.SIGNING_CERTIFICATE_PROFILE }}
+          files-folder: ${{ github.workspace }}\dist
+          files-folder-filter: exe
+          file-digest: SHA256
+          timestamp-rfc3161: http://timestamp.acs.microsoft.com
+          timestamp-digest: SHA256
+      - name: Verify the signatures and timestamps
+        run: |
+          $files = @(Get-ChildItem dist -Filter '*.exe' -File)
+          if ($files.Count -ne 2) { throw 'Expected two Windows executables.' }
+          foreach ($file in $files) {
+            $signature = Get-AuthenticodeSignature -LiteralPath $file.FullName
+            if ($signature.Status -ne 'Valid' -or -not $signature.TimeStamperCertificate) {
+              throw "Invalid or missing timestamped signature: $($file.Name) ($($signature.Status))"
+            }
+            Write-Host "$($file.Name) verified: $($signature.SignerCertificate.Subject)"
+          }
+      - uses: actions/upload-artifact@v7
+        with:
+          name: kamdar-windows-signed
+          path: dist/*.exe
+          if-no-files-found: error
